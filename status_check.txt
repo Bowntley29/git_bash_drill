@@ -1,3 +1,5 @@
 # Author: Bontle Mogapi
 
 Trying to practice for my programming final exam.
+
+I manifest to pass this programming final exam.
